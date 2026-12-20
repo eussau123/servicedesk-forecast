@@ -1,0 +1,8 @@
+# В репозиторий попадает только то, что перечислено ниже
+*
+!.gitignore
+!README.md
+!app.py
+!core.py
+!requirements.txt
+!start_windows.bat
